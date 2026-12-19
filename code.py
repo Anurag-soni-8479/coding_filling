@@ -1509,7 +1509,7 @@
 # b=2*3.14*r
 # print(f"yout circle area is {a}")
 
-a=int(input("what is your side value:-"))
+# a=int(input("what is your side value:-"))
 # b=int(input("what is your perpendicular value:-"))
 # c=int(input("what is your hypote value:-"))
 
@@ -1520,3 +1520,34 @@ a=int(input("what is your side value:-"))
 
 # print(f"this is area of squre :-{a*a}")
 
+# --------------data structure-----------------
+
+# sliding window technique
+# 1.fixed size / static size 
+# 2.variable size / dynamic size 
+
+# 1.fixed size / static size 
+
+# a=[1,3,5,4,5]
+# k=3
+# sub=[]
+# for i in range(len(a)-k+1):
+#     sub.append(a[i:i+k:])
+# print(sub)
+
+
+# 2.variable size / dynamic size 
+
+
+a = [1, 3, 5, 4, 5]
+k=8
+index=0
+csum=0
+t=[]
+for i in range(len(a)):
+    csum=csum+a[i]
+    while csum>k:
+        csum=csum-a[index]
+        index+=1
+    t.append(a[index:i+1:])
+print(t)
