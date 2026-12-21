@@ -1539,15 +1539,86 @@
 # 2.variable size / dynamic size 
 
 
-a = [1, 3, 5, 4, 5]
-k=8
-index=0
-csum=0
-t=[]
-for i in range(len(a)):
-    csum=csum+a[i]
-    while csum>k:
-        csum=csum-a[index]
-        index+=1
-    t.append(a[index:i+1:])
-print(t)
+# a = [1, 3, 5, 4, 5]
+# k=8
+# index=0
+# csum=0
+# t=[]
+# for i in range(len(a)):
+#     csum=csum+a[i]
+#     while csum>k:
+#         csum=csum-a[index]
+#         index+=1
+#     t.append(a[index:i+1:])
+# print(t)
+
+# ----------------Tree----------------------
+
+# binary tree
+# 1.full bt
+# 2.complete bt
+# 3.perfect bt 
+# 4.skewed bt
+
+# creation of bt
+
+class Node:
+    def __init__(self,data):
+        self.data=data
+        self.left=None
+        self.right=None
+root= Node(40)
+root.left=Node(4)
+root.right=Node(8)
+
+
+root.left.left=Node(2)
+root.left.right=Node(5)
+
+root.right.left=Node(6)
+root.right.right=Node(7)
+
+# searching / traversal 
+# 1.inorder (left--->root--->right)
+
+# def inorder(root):
+#     if root is None:
+#         return 
+#     inorder(root.left)
+#     print(root.data,end=" ")
+#     inorder(root.right)
+# print("inorder")
+# inorder(root)
+
+
+# # 2.preorder (root--->left--->right)
+# def preorder(root):
+#     if root is None:
+#         return 
+#     print(root.data,end=" ")
+#     preorder(root.left)
+#     preorder(root.right)
+# print("preorder")
+# preorder(root)
+
+
+# # 2.postorder (left--->right--->root)
+# def postorder(root):
+#     if root is None:
+#         return 
+#     postorder(root.left)
+#     postorder(root.right)
+#     print(root.data,end=" ")
+# postorder(root)
+
+
+# sum of leaf node
+
+
+def leafsum(root):
+    if root is None:
+        return 0
+    if root.left is None and root.right is None:
+        return root.data 
+    return leafsum(root.left)+leafsum(root.right)
+print(leafsum(root))
