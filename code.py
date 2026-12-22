@@ -1615,10 +1615,64 @@ root.right.right=Node(7)
 # sum of leaf node
 
 
-def leafsum(root):
-    if root is None:
-        return 0
-    if root.left is None and root.right is None:
-        return root.data 
-    return leafsum(root.left)+leafsum(root.right)
-print(leafsum(root))
+# def leafsum(root):
+#     if root is None:
+#         return 0
+#     if root.left is None and root.right is None:
+#         return root.data 
+#     return leafsum(root.left)+leafsum(root.right)
+# print(leafsum(root))
+
+
+
+# Sorting technique
+
+# 1.bubble sort 
+
+# a=[4,6,47,3,8]
+# for i in range(len(a)):
+#     for j in range(len(a)-i-1):
+#         if a[j]>a[j+1]:
+#             a[j],a[j+1]=a[j+1],a[j]
+# print(a)
+
+
+# 2.selection sort
+
+# arr = [5, 3, 8, 2, 1]
+# for i in range(len(arr)):
+#     min_index=i
+#     for j in range(i+1,len(arr)):
+#         if arr[min_index]>arr[j]:
+#             min_index=j
+#     arr[min_index],arr[i]=arr[i],arr[min_index]
+# print(arr)
+
+
+
+# recursion :when function is call itself repeaditly and it is contain 
+
+# def show(n):
+#     if n==0:
+#         return 
+#     print(n,end=" ")
+#     show(n-1)
+# show(6)
+
+
+# def sum(n):
+#     if n==0:
+#         return 0
+#     return n+sum(n-1)
+# print(sum(8))
+
+# def fact(n):
+#     if n==0:
+#         return 1
+#     return n*fact(n-1)
+# print(fact(5))
+
+
+
+
+
