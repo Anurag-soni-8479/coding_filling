@@ -1649,15 +1649,34 @@ root.right.right=Node(7)
 # print(arr)
 
 
+# Merge sort
+# arr=[2,4,1,6,4,8,9]
+# size=1
+# n=len(arr)
+# while size<n:
+#     for i in range(0,n,2*size):
+#         mid=min(i+size,n)
+#         end=min(i+2*size,n)
+        
+#         left=arr[i:mid]
+#         right=arr[mid:end]
+        
+#         arr[i:end]=sorted(left+right)
+#     size=size*2
+# print(arr)
 
-# recursion :when function is call itself repeaditly and it is contain 
+
+
+
+
+# recursion :when function is call itself .
 
 # def show(n):
 #     if n==0:
 #         return 
 #     print(n,end=" ")
 #     show(n-1)
-# show(6)
+# show(100)
 
 
 # def sum(n):
@@ -1669,10 +1688,46 @@ root.right.right=Node(7)
 # def fact(n):
 #     if n==0:
 #         return 1
-#     return n*fact(n-1)
-# print(fact(5))
+#     else:
+#         return n*fact(n-1)
+# print(fact(3))
+
+n=int(input("tell me your no:---"))
+fact=1
+for i in range(1,n+1):
+    fact*=i  #fact=fact*i
+print(fact)
 
 
 
 
+# stack 
+# Operations in satck:---- push(x),pop(),peek()/top(),isempty(),size().
 
+# class stack:
+#     def __init__(self):
+#         self.item=[]
+#     def push(self,value):
+#         self.item.append(value)
+#     def pop(self):
+#         if self.isempty():
+#             return None
+#         return self.item.pop()
+#     def peak(self):
+#         if self.isempty():
+#             return None
+#         return self.item.peak()
+#     def isempty(self):
+#         return len(self.item)==0
+#     def size(self):
+#         return len(self.item)
+# s=stack()
+# s.push(12)
+# s.push(14)
+# s.push(11)
+# s.push(17)
+
+
+# # print(s.pop())
+# print(s.peek())
+        
